@@ -54,8 +54,3 @@ Enhanced GenAI evaluation remains pending. Quantum result is not proof of genera
 ## Development Activity
 ![Public repository metrics](assets/github.svg)
 
-<!-- inventory:start -->
-Public inventory: 10 repositories at initial audit, 12 December 2026. Live metrics await first successful refresh.
-<!-- inventory:end -->
-
-Private repository count (11) is an aggregate snapshot from 12 December 2026, not a live count. No private names, links or contents are published. The two planned portfolios are excluded from repository counts until published. Only public repositories are included in automated analytics. Language bytes are not proficiency scores; stars and forks are not quality ratings. Repository documentation was inspected, not every source file or runtime. No production or independent validation is implied.
