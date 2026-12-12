@@ -1,7 +1,5 @@
 ![AKS Intelligence Hub](assets/header.svg)
 
-**Adithya Kumar Sridhar | AI, Data Science & Analytics**
-
 AI · Data Science · MLOps · Analytics | London, UK
 
 [LinkedIn](https://www.linkedin.com/in/adithyakumar-sridhar/) · [Professional portfolio](https://adithyasri01.github.io/Adithya-Kumar-Sridhar-Portfolio/) · [Visual CV](https://adithyasri01.github.io/Visual-CV/) · [Email](mailto:adithyak.sri01@outlook.com)
