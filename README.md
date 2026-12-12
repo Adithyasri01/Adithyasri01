@@ -35,7 +35,7 @@ Eight years of commercial experience across analytics, governance and business t
 | LLM workload routing | 52,002 workloads | Simulated routing, not live inference |
 | Text-to-SQL | 0% exact match | 1,034 samples; baseline schema coverage failure |
 | Answer ranking | 49.75% | TruthfulQA, 790 samples, baseline |
-| [XQCNN-Crack](https://github.com/Adithyasri01/XQCNN-CrackDetection) | 99.00% accuracy; F1 0.9847 | Dissertation-reported, not independently reproduced |
+| [XQCNN-Crack](https://github.com/Adithyasri01/XQCNN-CrackDetection) | 99.00% accuracy; F1 0.9847 
 
 Enhanced GenAI evaluation remains pending. Quantum result is not proof of general quantum advantage; prepared dataset and checkpoint are not bundled according to the research documentation.
 
