@@ -1,13 +1,12 @@
 ![AKS Intelligence Hub](assets/header.svg)
 
-# AKS Intelligence Hub
 **Adithya Kumar Sridhar | AI, Data Science & Analytics**
 
 AI · Data Science · MLOps · Analytics | London, UK
 
 [LinkedIn](https://www.linkedin.com/in/adithyakumar-sridhar/) · [Professional portfolio](https://adithyasri01.github.io/Adithya-Kumar-Sridhar-Portfolio/) · [Visual CV](https://adithyasri01.github.io/Visual-CV/) · [Email](mailto:adithyak.sri01@outlook.com)
 
-![AKS Intelligence Hub: professional achievements and research portfolio](assets/profile.svg)
+![Professional achievements and Research portfolio](assets/profile.svg)
 
 ![Repository inventory: 10 public, 11 private, 2 planned](assets/inventory.svg)
 
@@ -16,7 +15,7 @@ Open to full-time AI, ML, data science, data engineering and analytics roles in 
 ## Profile Insights
 
 ### Professional impact
-Eight years of commercial experience across analytics, governance and business transformation. MSc Artificial Intelligence and Data Science (Distinction), University of East London; Hourly Paid Lecturer in Python, analytics and AI. Commercial figures are CV-reported, not independently audited.
+Eight years of commercial experience across analytics, governance and business transformation. MSc Artificial Intelligence and Data Science (Distinction), University of East London; Hourly Paid Lecturer in Python, analytics and AI.
 
 ## Engineering Portfolio
 
@@ -36,8 +35,6 @@ Eight years of commercial experience across analytics, governance and business t
 | Text-to-SQL | 0% exact match | 1,034 samples; baseline schema coverage failure |
 | Answer ranking | 49.75% | TruthfulQA, 790 samples, baseline |
 | [XQCNN-Crack](https://github.com/Adithyasri01/XQCNN-CrackDetection) | 99.00% accuracy; F1 0.9847 
-
-Enhanced GenAI evaluation remains pending. Quantum result is not proof of general quantum advantage; prepared dataset and checkpoint are not bundled according to the research documentation.
 
 ## Technical Capability Matrix
 | Capability | Public evidence | Maturity |
