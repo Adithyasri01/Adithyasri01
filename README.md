@@ -5,7 +5,7 @@
 
 AI · Data Science · MLOps · Analytics | London, UK
 
-[LinkedIn](https://www.linkedin.com/in/adithyakumar-sridhar/) · [Professional portfolio](https://github.com/Adithyasri01/Adithya-Kumar-Sridhar-Portfolio) · [Visual CV](https://github.com/Adithyasri01/Photo-card-Resume) · [Email](mailto:adithyak.sri01@outlook.com)
+[LinkedIn](https://www.linkedin.com/in/adithyakumar-sridhar/) · [Professional portfolio](https://adithyasri01.github.io/Adithya-Kumar-Sridhar-Portfolio/) · [Visual CV](https://github.com/Adithyasri01/Photo-card-Resume) · [Email](mailto:adithyak.sri01@outlook.com)
 
 ![AKS Intelligence Hub: professional achievements and research portfolio](assets/profile.svg)
 
