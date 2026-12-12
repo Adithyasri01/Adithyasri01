@@ -1,4 +1,4 @@
-![AKS Intelligence Hub](assets/header.svg)
+![](assets/header.svg)
 
 AI · Data Science · MLOps · Analytics | London, UK
 
